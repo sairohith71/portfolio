@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gadekari Konda Sai Rohith Royal | AI/ML & Computational Science Engineer</title>
+  <meta name="description" content="Portfolio of Gadekari Konda Sai Rohith Royal - Computer Science Graduate, AI/ML Developer, Predictive Analytics & Deep Learning Specialist. Explore projects with full technical explanations and GitHub repositories.">
+
+  <!-- Google Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Neural Canvas Background -->
+  <canvas id="neuralCanvas"></canvas>
+
+  <!-- Global Header Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-accent">&lt;</span>Sai Rohith Royal<span class="logo-accent"> /&gt;</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#explainer-hub" class="nav-link highlight-nav"><i class="fa-solid fa-graduation-cap"></i> Term Explainer</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#ai-playground" class="nav-link"><i class="fa-solid fa-microchip"></i> Live AI Demo</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#contact" class="nav-link btn-nav">Contact Me</a>
+      </nav>
+
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="hero">
+      <div class="hero-container">
+        <div class="hero-content">
+          <div class="badge-status">
+            <span class="status-dot"></span> Available for AI/ML & Computational Science Roles
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Gadekari Konda Sai Rohith Royal</span>
+          </h1>
+
+          <h2 class="hero-subtitle">
+            AI/ML Engineer | Data Processing & Backend Specialist
+          </h2>
+
+          <p class="hero-description">
+            Computer Science Graduate from <strong class="term-trigger" data-term="veltech">Vel Tech University (CGPA 8.6)</strong>. Passionate about building high-accuracy <span class="term-trigger" data-term="cnn">CNN</span> diagnostic models, <span class="term-trigger" data-term="xgboost">XGBoost</span> predictive systems, and IoT solutions. Explore my interactive portfolio where <em>every technical concept is fully explained in clear terms!</em>
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <i class="fa-solid fa-rocket"></i> View Projects & Code
+            </a>
+            <a href="#explainer-hub" class="btn btn-secondary">
+              <i class="fa-solid fa-book-open"></i> Interactive Tech Explainer
+            </a>
+            <a href="https://github.com/sairohith71" target="_blank" class="btn btn-outline" title="GitHub Profile">
+              <i class="fa-brands fa-github"></i> GitHub
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-card">
+              <span class="stat-number">8.6</span>
+              <span class="stat-label">B.Tech CGPA</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number">4+</span>
+              <span class="stat-label">AI & ML Projects</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number">3+</span>
+              <span class="stat-label">Professional Certifications</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number">100%</span>
+              <span class="stat-label">GitHub Source Code Available</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="profile-card-3d">
+            <div class="profile-avatar-wrapper">
+              <div class="avatar-ring"></div>
+              <div class="avatar-box">
+                <!-- High-tech SVG Profile Representation of Sai Rohith Royal -->
+                <svg class="avatar-svg" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="avatarGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#00f2fe" />
+                      <stop offset="100%" stop-color="#4facfe" />
+                    </linearGradient>
+                    <linearGradient id="suitGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#1e293b" />
+                      <stop offset="100%" stop-color="#0f172a" />
+                    </linearGradient>
+                  </defs>
+                  <circle cx="100" cy="100" r="95" fill="#0b0f19" stroke="url(#avatarGrad)" stroke-width="3"/>
+                  <!-- Futuristic Cyber Graphic Headset/Background -->
+                  <path d="M 40 100 A 60 60 0 0 1 160 100" stroke="#00f2fe" stroke-width="2" stroke-dasharray="4 4"/>
+                  <!-- Male silhouette with suit -->
+                  <path d="M 40 180 C 40 140 70 130 100 130 C 130 130 160 140 160 180 Z" fill="url(#suitGrad)" stroke="#38bdf8" stroke-width="1.5"/>
+                  <path d="M 90 130 L 100 155 L 110 130 Z" fill="#00f2fe"/>
+                  <path d="M 75 90 C 75 60 125 60 125 90 C 125 115 75 115 75 90 Z" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+                  <circle cx="85" cy="85" r="4" fill="#00f2fe"/>
+                  <circle cx="115" cy="85" r="4" fill="#00f2fe"/>
+                  <!-- Smile -->
+                  <path d="M 90 100 Q 100 108 110 100" stroke="#00f2fe" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </div>
+            </div>
+            <div class="card-info">
+              <span class="card-name">Sai Rohith Royal</span>
+              <span class="card-role"><i class="fa-solid fa-code"></i> AI & Software Engineer</span>
+              <div class="contact-quick-links">
+                <a href="mailto:Sairohithroyal01@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
+                <a href="tel:8919101419" title="Phone"><i class="fa-solid fa-phone"></i></a>
+                <a href="https://github.com/sairohith71" target="_blank" title="GitHub Profile"><i class="fa-brands fa-github"></i></a>
+                <a href="https://linkedin.com/in/sai-rohith-royal" target="_blank" title="LinkedIn Profile"><i class="fa-brands fa-linkedin"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- UNIQUE FEATURE: INTERACTIVE TECH EXPLAINER HUB -->
+    <section class="explainer-section" id="explainer-hub">
+      <div class="section-container">
+        <div class="section-header text-center">
+          <span class="section-badge"><i class="fa-solid fa-wand-magic-sparkles"></i> Unique Portfolio Feature</span>
+          <h2 class="section-title">Interactive Technical Term Explainer</h2>
+          <p class="section-subtitle">
+            Not sure what a technical term means? Click on any highlighted keyword anywhere on this website, or search below to get a crystal-clear <strong>"Explain Like I'm 5"</strong> breakdown along with technical deep dives!
+          </p>
+        </div>
+
+        <!-- Term Search Bar -->
+        <div class="glossary-search-box">
+          <i class="fa-solid fa-magnifying-glass search-icon"></i>
+          <input type="text" id="termSearchInput" placeholder="Search any term (e.g. CNN, XGBoost, Ultrasonic Sensor, SQL, Preprocessing...)" aria-label="Search technical terms">
+          <button class="btn btn-search" id="clearSearchBtn"><i class="fa-solid fa-xmark"></i> Clear</button>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="term-categories">
+          <button class="cat-chip active" data-cat="all">All Terms</button>
+          <button class="cat-chip" data-cat="aiml">AI & Deep Learning</button>
+          <button class="cat-chip" data-cat="ml">Machine Learning Algorithms</button>
+          <button class="cat-chip" data-cat="hardware">Sensors & Hardware</button>
+          <button class="cat-chip" data-cat="software">Software & Networking</button>
+        </div>
+
+        <!-- Term Grid -->
+        <div class="terms-grid" id="termsGrid">
+          <!-- Populated dynamically by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT & OBJECTIVE SECTION -->
+    <section class="about-section" id="about">
+      <div class="section-container">
+        <div class="about-grid">
+          <div class="about-card">
+            <h3 class="about-title"><i class="fa-solid fa-user-astronaut"></i> Career Objective</h3>
+            <p>
+              Motivated Computer Science graduate seeking an <strong>AI/ML Computational Science Associate</strong> role to apply my skills in <span class="term-trigger" data-term="python">Python</span>, <span class="term-trigger" data-term="aiml">AI/ML</span>, <span class="term-trigger" data-term="datapreprocessing">data processing</span>, and backend development. Eager to contribute to developing reliable applications, <span class="term-trigger" data-term="api">APIs</span>, automation, and analytics solutions while continuously learning emerging technologies and collaborating effectively with cross-functional teams.
+            </p>
+          </div>
+
+          <div class="about-details">
+            <div class="info-item">
+              <i class="fa-solid fa-location-dot"></i>
+              <div>
+                <strong>Location:</strong>
+                <span>Husenapuram, Orvakal, Kurnool, Andhra Pradesh, 518010</span>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="fa-solid fa-envelope"></i>
+              <div>
+                <strong>Email:</strong>
+                <a href="mailto:Sairohithroyal01@gmail.com">Sairohithroyal01@gmail.com</a>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="fa-solid fa-phone"></i>
+              <div>
+                <strong>Phone:</strong>
+                <a href="tel:8919101419">+91 8919101419</a>
+              </div>
+            </div>
+            <div class="info-item">
+              <i class="fa-brands fa-github"></i>
+              <div>
+                <strong>GitHub Profile:</strong>
+                <a href="https://github.com/sairohith71" target="_blank">github.com/sairohith71</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section class="skills-section" id="skills">
+      <div class="section-container">
+        <div class="section-header text-center">
+          <span class="section-badge"><i class="fa-solid fa-layer-group"></i> Expertise & Toolkit</span>
+          <h2 class="section-title">Technical Skills & Competencies</h2>
+          <p class="section-subtitle">Comprehensive set of programming languages, databases, machine learning frameworks, and soft skills.</p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Programming Languages -->
+          <div class="skill-category-card">
+            <div class="skill-icon-header">
+              <i class="fa-solid fa-code"></i>
+              <h3>Programming Languages</h3>
+            </div>
+            <div class="skill-pills">
+              <span class="skill-tag term-trigger" data-term="python"><i class="fa-brands fa-python"></i> Python</span>
+              <span class="skill-tag term-trigger" data-term="java"><i class="fa-brands fa-java"></i> Java</span>
+              <span class="skill-tag term-trigger" data-term="c"><i class="fa-solid fa-c"></i> C</span>
+            </div>
+          </div>
+
+          <!-- DBMS -->
+          <div class="skill-category-card">
+            <div class="skill-icon-header">
+              <i class="fa-solid fa-database"></i>
+              <h3>DBMS & Databases</h3>
+            </div>
+            <div class="skill-pills">
+              <span class="skill-tag term-trigger" data-term="sql"><i class="fa-solid fa-table"></i> SQL</span>
+              <span class="skill-tag term-trigger" data-term="dbms"><i class="fa-solid fa-server"></i> Relational Database Management Systems</span>
+            </div>
+          </div>
+
+          <!-- Web Technologies -->
+          <div class="skill-category-card">
+            <div class="skill-icon-header">
+              <i class="fa-solid fa-globe"></i>
+              <h3>Web Technologies</h3>
+            </div>
+            <div class="skill-pills">
+              <span class="skill-tag term-trigger" data-term="html"><i class="fa-brands fa-html5"></i> HTML5</span>
+              <span class="skill-tag term-trigger" data-term="css"><i class="fa-brands fa-css3-alt"></i> CSS3</span>
+              <span class="skill-tag term-trigger" data-term="js"><i class="fa-brands fa-js"></i> JavaScript</span>
+            </div>
+          </div>
+
+          <!-- AIML Competencies -->
+          <div class="skill-category-card">
+            <div class="skill-icon-header">
+              <i class="fa-solid fa-brain"></i>
+              <h3>AI & Machine Learning</h3>
+            </div>
+            <div class="skill-pills">
+              <span class="skill-tag term-trigger" data-term="datapreprocessing"><i class="fa-solid fa-filter"></i> Data Preprocessing</span>
+              <span class="skill-tag term-trigger" data-term="predictiveanalysis"><i class="fa-solid fa-chart-line"></i> Predictive Analysis</span>
+              <span class="skill-tag term-trigger" data-term="cnn"><i class="fa-solid fa-network-wired"></i> Convolutional Neural Networks (CNNs)</span>
+              <span class="skill-tag term-trigger" data-term="randomforest"><i class="fa-solid fa-tree"></i> Random Forest</span>
+              <span class="skill-tag term-trigger" data-term="xgboost"><i class="fa-solid fa-bolt"></i> XGBoost</span>
+              <span class="skill-tag term-trigger" data-term="neuralnetwork"><i class="fa-solid fa-circle-nodes"></i> Neural Networks</span>
+            </div>
+          </div>
+
+          <!-- Development Tools -->
+          <div class="skill-category-card">
+            <div class="skill-icon-header">
+              <i class="fa-solid fa-screwdriver-wrench"></i>
+              <h3>Tools & Environments</h3>
+            </div>
+            <div class="skill-pills">
+              <span class="skill-tag term-trigger" data-term="colab"><i class="fa-brands fa-google"></i> Google Colab</span>
+              <span class="skill-tag term-trigger" data-term="eclipse"><i class="fa-solid fa-laptop-code"></i> Eclipse IDE</span>
+              <span class="skill-tag term-trigger" data-term="github"><i class="fa-brands fa-github"></i> Git & GitHub</span>
+            </div>
+          </div>
+
+          <!-- Soft Skills -->
+          <div class="skill-category-card">
+            <div class="skill-icon-header">
+              <i class="fa-solid fa-people-group"></i>
+              <h3>Soft Skills</h3>
+            </div>
+            <div class="skill-pills">
+              <span class="skill-tag"><i class="fa-solid fa-comments"></i> Communication</span>
+              <span class="skill-tag"><i class="fa-solid fa-bolt-lightning"></i> Quick Learner</span>
+              <span class="skill-tag"><i class="fa-solid fa-puzzle-piece"></i> Problem Solving</span>
+              <span class="skill-tag"><i class="fa-solid fa-handshake"></i> Collaboration</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION WITH GITHUB LINKS -->
+    <section class="projects-section" id="projects">
+      <div class="section-container">
+        <div class="section-header text-center">
+          <span class="section-badge"><i class="fa-solid fa-diagram-project"></i> Portfolio Showcase</span>
+          <h2 class="section-title">Featured Engineering Projects</h2>
+          <p class="section-subtitle">
+            All projects include complete source code links on GitHub and technical term explanations.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card">
+            <div class="project-header">
+              <span class="project-date"><i class="fa-regular fa-calendar"></i> Sep 2022 – Jan 2023</span>
+              <span class="project-tag-badge">IoT & Embedded Systems</span>
+            </div>
+
+            <h3 class="project-title">Blind Guidance Glasses</h3>
+
+            <p class="project-desc">
+              Designed smart assistive guidance glasses using <span class="term-trigger" data-term="ultrasonicsensor">ultrasonic sensors</span> for real-time obstacle detection. Implemented <span class="term-trigger" data-term="voicefeedback">voice feedback</span> to assist visually impaired users with safe and efficient navigation.
+            </p>
+
+            <div class="project-tech-stack">
+              <span class="tech-badge term-trigger" data-term="ultrasonicsensor">Ultrasonic Sensors</span>
+              <span class="tech-badge term-trigger" data-term="voicefeedback">Voice Feedback</span>
+              <span class="tech-badge term-trigger" data-term="c">C / Microcontrollers</span>
+              <span class="tech-badge term-trigger" data-term="hardware">Arduino/Sensors</span>
+            </div>
+
+            <div class="project-footer">
+              <a href="https://github.com/sairohith71/blind-guidance-glasses" target="_blank" class="btn btn-github">
+                <i class="fa-brands fa-github"></i> View GitHub Repository
+              </a>
+              <button class="btn btn-details term-trigger" data-term="ultrasonicsensor">
+                <i class="fa-solid fa-circle-info"></i> How it Works
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card">
+            <div class="project-header">
+              <span class="project-date"><i class="fa-regular fa-calendar"></i> Dec 2023 – Nov 2024</span>
+              <span class="project-tag-badge">AI & Public Safety</span>
+            </div>
+
+            <h3 class="project-title">Proximity Management & Public Health Surveillance in Crisis Scenarios using AI</h3>
+
+            <p class="project-desc">
+              Developed an AI-based system for <span class="term-trigger" data-term="proximitymanagement">proximity management</span> and <span class="term-trigger" data-term="publichealthsurveillance">public health surveillance</span> in crisis scenarios. Used <span class="term-trigger" data-term="aiml">machine learning</span> and sensor data to monitor crowd behavior and enhance emergency response.
+            </p>
+
+            <div class="project-tech-stack">
+              <span class="tech-badge term-trigger" data-term="proximitymanagement">Proximity Analytics</span>
+              <span class="tech-badge term-trigger" data-term="publichealthsurveillance">Surveillance AI</span>
+              <span class="tech-badge term-trigger" data-term="python">Python</span>
+              <span class="tech-badge term-trigger" data-term="predictiveanalysis">Predictive Analysis</span>
+            </div>
+
+            <div class="project-footer">
+              <a href="https://github.com/sairohith71/proximity-management-ai" target="_blank" class="btn btn-github">
+                <i class="fa-brands fa-github"></i> View GitHub Repository
+              </a>
+              <button class="btn btn-details term-trigger" data-term="proximitymanagement">
+                <i class="fa-solid fa-circle-info"></i> How it Works
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card">
+            <div class="project-header">
+              <span class="project-date"><i class="fa-regular fa-calendar"></i> Dec 2024 – May 2025</span>
+              <span class="project-tag-badge">Deep Learning & Healthcare</span>
+            </div>
+
+            <h3 class="project-title">Bone Fracture Analysis & Detection System Using Deep Learning</h3>
+
+            <p class="project-desc">
+              Developed a deep learning system for bone fracture detection using medical X-ray images. Utilized <span class="term-trigger" data-term="cnn">Convolutional Neural Networks (CNNs)</span> to automatically identify and classify fractures, dramatically improving diagnostic speed and medical accuracy.
+            </p>
+
+            <div class="project-tech-stack">
+              <span class="tech-badge term-trigger" data-term="cnn">CNN Architecture</span>
+              <span class="tech-badge term-trigger" data-term="datapreprocessing">X-Ray Preprocessing</span>
+              <span class="tech-badge term-trigger" data-term="python">Python / TensorFlow</span>
+              <span class="tech-badge term-trigger" data-term="neuralnetwork">Deep Neural Networks</span>
+            </div>
+
+            <div class="project-footer">
+              <a href="https://github.com/sairohith71/bone-fracture-detection-cnn" target="_blank" class="btn btn-github">
+                <i class="fa-brands fa-github"></i> View GitHub Repository
+              </a>
+              <button class="btn btn-details term-trigger" data-term="cnn">
+                <i class="fa-solid fa-circle-info"></i> How it Works
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card featured-project">
+            <div class="featured-ribbon"><i class="fa-solid fa-star"></i> Featured ML System</div>
+
+            <div class="project-header">
+              <span class="project-date"><i class="fa-regular fa-calendar"></i> Dec 2025 – Apr 2026</span>
+              <span class="project-tag-badge">Multi-Model Ensemble Machine Learning</span>
+            </div>
+
+            <h3 class="project-title">Multi Disease Prediction System</h3>
+
+            <p class="project-desc">
+              Developed a machine learning-based system to predict multiple diseases including Diabetes, Breast Cancer, Lung Cancer, <span class="term-trigger" data-term="parkinsons">Parkinson’s Disease</span>, and <span class="term-trigger" data-term="adiposity">Adiposity</span>. Implemented <span class="term-trigger" data-term="randomforest">Random Forest</span>, <span class="term-trigger" data-term="xgboost">XGBoost</span>, and <span class="term-trigger" data-term="neuralnetwork">Neural Network</span> models with rigorous <span class="term-trigger" data-term="datapreprocessing">data preprocessing</span> and feature selection.
+            </p>
+
+            <div class="project-tech-stack">
+              <span class="tech-badge term-trigger" data-term="randomforest">Random Forest</span>
+              <span class="tech-badge term-trigger" data-term="xgboost">XGBoost</span>
+              <span class="tech-badge term-trigger" data-term="neuralnetwork">Neural Networks</span>
+              <span class="tech-badge term-trigger" data-term="datapreprocessing">Feature Selection</span>
+            </div>
+
+            <div class="project-footer">
+              <a href="https://github.com/sairohith71/multi-disease-prediction-system" target="_blank" class="btn btn-github">
+                <i class="fa-brands fa-github"></i> View GitHub Repository
+              </a>
+              <a href="#ai-playground" class="btn btn-primary">
+                <i class="fa-solid fa-play"></i> Try Live Predictor Below
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- UNIQUE FEATURE: INTERACTIVE AI DISEASE PREDICTOR PLAYGROUND -->
+    <section class="ai-playground-section" id="ai-playground">
+      <div class="section-container">
+        <div class="section-header text-center">
+          <span class="section-badge"><i class="fa-solid fa-flask-vial"></i> Live Interactive AI Playground</span>
+          <h2 class="section-title">Interactive Multi-Disease Prediction Simulator</h2>
+          <p class="section-subtitle">
+            Experience Rohith's Machine Learning Algorithm in real-time! Adjust the patient health parameters below to see how <strong class="term-trigger" data-term="xgboost">XGBoost</strong> & <strong class="term-trigger" data-term="randomforest">Random Forest</strong> ensemble models analyze disease probabilities.
+          </p>
+        </div>
+
+        <div class="playground-wrapper">
+          <div class="simulator-controls">
+            <h3><i class="fa-solid fa-sliders"></i> Patient Health Input Parameters</h3>
+            
+            <div class="input-group">
+              <label for="glucoseInput">Glucose Level (mg/dL): <span id="glucoseVal" class="val-display">120</span></label>
+              <input type="range" id="glucoseInput" min="70" max="220" value="120">
+            </div>
+
+            <div class="input-group">
+              <label for="bmiInput">Body Mass Index (BMI): <span id="bmiVal" class="val-display">26.5</span></label>
+              <input type="range" id="bmiInput" min="15" max="45" value="26.5" step="0.1">
+            </div>
+
+            <div class="input-group">
+              <label for="ageInput">Age (Years): <span id="ageVal" class="val-display">35</span></label>
+              <input type="range" id="ageInput" min="18" max="85" value="35">
+            </div>
+
+            <div class="input-group">
+              <label for="tremorInput">Motor Tremor Index (Parkinson's Metric): <span id="tremorVal" class="val-display">12</span></label>
+              <input type="range" id="tremorInput" min="0" max="50" value="12">
+            </div>
+
+            <button class="btn btn-primary btn-full" id="runSimulationBtn">
+              <i class="fa-solid fa-brain"></i> Compute ML Prediction Ensemble
+            </button>
+          </div>
+
+          <div class="simulator-results">
+            <h3><i class="fa-solid fa-chart-pie"></i> ML Inference Diagnostics Output</h3>
+
+            <div class="result-cards-grid">
+              <!-- Diabetes Risk -->
+              <div class="risk-card" id="cardDiabetes">
+                <div class="risk-header">
+                  <span>Diabetes Risk</span>
+                  <span class="risk-badge" id="badgeDiabetes">Low</span>
+                </div>
+                <div class="risk-bar-container">
+                  <div class="risk-bar" id="barDiabetes" style="width: 25%;"></div>
+                </div>
+                <div class="risk-meta">Probability: <span id="probDiabetes">25%</span></div>
+              </div>
+
+              <!-- Adiposity Risk -->
+              <div class="risk-card" id="cardAdiposity">
+                <div class="risk-header">
+                  <span>Adiposity Risk</span>
+                  <span class="risk-badge" id="badgeAdiposity">Moderate</span>
+                </div>
+                <div class="risk-bar-container">
+                  <div class="risk-bar" id="barAdiposity" style="width: 45%;"></div>
+                </div>
+                <div class="risk-meta">Probability: <span id="probAdiposity">45%</span></div>
+              </div>
+
+              <!-- Parkinson's Risk -->
+              <div class="risk-card" id="cardParkinsons">
+                <div class="risk-header">
+                  <span>Parkinson's Risk</span>
+                  <span class="risk-badge" id="badgeParkinsons">Low</span>
+                </div>
+                <div class="risk-bar-container">
+                  <div class="risk-bar" id="barParkinsons" style="width: 15%;"></div>
+                </div>
+                <div class="risk-meta">Probability: <span id="probParkinsons">15%</span></div>
+              </div>
+            </div>
+
+            <div class="model-meta-box">
+              <strong>Algorithm Explanation:</strong>
+              <p id="simExplanation">
+                Selected model uses an ensemble weighted average of <span class="term-trigger" data-term="randomforest">Random Forest</span> (decision trees) and <span class="term-trigger" data-term="xgboost">XGBoost</span>. High glucose combined with elevated BMI increases Diabetes and Adiposity risk scores.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION SECTION -->
+    <section class="education-section" id="education">
+      <div class="section-container">
+        <div class="section-header text-center">
+          <span class="section-badge"><i class="fa-solid fa-graduation-cap"></i> Academic Journey</span>
+          <h2 class="section-title">Education & Academic Record</h2>
+        </div>
+
+        <div class="timeline">
+          <!-- B.Tech -->
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <span class="timeline-period">2022 – 2026</span>
+              <h3 class="degree-title">B.Tech in Computer Science & Engineering</h3>
+              <p class="institution">Vel Tech Rangarajan Dr. Sagunthala R&D Institute of Science and Technology, Chennai, Tamil Nadu</p>
+              <div class="cgpa-badge"><i class="fa-solid fa-award"></i> CGPA: <strong>8.6 / 10.0</strong></div>
+            </div>
+          </div>
+
+          <!-- Higher Secondary -->
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <span class="timeline-period">2020 – 2022</span>
+              <h3 class="degree-title">Higher Secondary Education (MPC)</h3>
+              <p class="institution">Sri Chaitanya Junior College, Kurnool, Andhra Pradesh</p>
+              <div class="cgpa-badge"><i class="fa-solid fa-award"></i> CGPA: <strong>7.8 / 10.0</strong></div>
+            </div>
+          </div>
+
+          <!-- Secondary -->
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <span class="timeline-period">2019 – 2020</span>
+              <h3 class="degree-title">Secondary Education (10th Standard)</h3>
+              <p class="institution">Montessori Gurukul High School, Kurnool, Andhra Pradesh</p>
+              <div class="cgpa-badge highlight-cgpa"><i class="fa-solid fa-trophy"></i> CGPA: <strong>10.0 / 10.0 (Perfect Score)</strong></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS & VOLUNTEERING -->
+    <section class="cert-section" id="certifications">
+      <div class="section-container">
+        <div class="dual-grid">
+          <!-- Certifications -->
+          <div class="cert-block">
+            <h2 class="section-title"><i class="fa-solid fa-certificate"></i> Certifications</h2>
+            <div class="cert-cards">
+              <div class="cert-card">
+                <div class="cert-icon"><i class="fa-solid fa-vial-circle-check"></i></div>
+                <div>
+                  <h4>Software Testing - Testing Techniques</h4>
+                  <p>Infosys Springboard | 2025</p>
+                  <span class="term-trigger cert-link" data-term="softwaretesting">What is Software Testing?</span>
+                </div>
+              </div>
+
+              <div class="cert-card">
+                <div class="cert-icon"><i class="fa-solid fa-network-wired"></i></div>
+                <div>
+                  <h4>CCNAv7: INTRODUCTION TO NETWORKS</h4>
+                  <p>Cisco Networking Academy | 2024</p>
+                  <span class="term-trigger cert-link" data-term="ccna">What is CCNA Networking?</span>
+                </div>
+              </div>
+
+              <div class="cert-card">
+                <div class="cert-icon"><i class="fa-solid fa-code"></i></div>
+                <div>
+                  <h4>Data Structures and Algorithms</h4>
+                  <p>Infosys Springboard | 2024</p>
+                  <span class="term-trigger cert-link" data-term="dsa">What is DSA?</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Volunteering -->
+          <div class="volunteer-block">
+            <h2 class="section-title"><i class="fa-solid fa-hands-holding-heart"></i> Leadership & Community</h2>
+            <div class="volunteer-card">
+              <div class="volunteer-header">
+                <h3>CPC (Community pro Service) Volunteer</h3>
+                <span class="vol-date">2023 – Present | Chennai, India</span>
+              </div>
+              <p class="vol-org">Vel Tech Rangarajan Dr. Sagunthala R&D Institute of Science and Technology</p>
+              <p class="vol-desc">
+                Committed to serving the community and promoting social welfare through various social impact activities. Collaborated with volunteers and stakeholders to raise awareness about social issues, organize drive events, and contribute to positive community transformation.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact-section" id="contact">
+      <div class="section-container">
+        <div class="section-header text-center">
+          <span class="section-badge"><i class="fa-solid fa-paper-plane"></i> Get In Touch</span>
+          <h2 class="section-title">Let's Connect & Collaborate</h2>
+          <p class="section-subtitle">Open for AI/ML Associate roles, software engineering positions, and innovative research projects.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card-info">
+            <h3>Direct Contact Channels</h3>
+
+            <div class="contact-link-box">
+              <i class="fa-solid fa-envelope"></i>
+              <div>
+                <span>Send Email</span>
+                <a href="mailto:Sairohithroyal01@gmail.com">Sairohithroyal01@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="contact-link-box">
+              <i class="fa-solid fa-phone"></i>
+              <div>
+                <span>Call Directly</span>
+                <a href="tel:8919101419">+91 8919101419</a>
+              </div>
+            </div>
+
+            <div class="contact-link-box">
+              <i class="fa-brands fa-github"></i>
+              <div>
+                <span>GitHub Repositories</span>
+                <a href="https://github.com/sairohith71" target="_blank">github.com/sairohith71</a>
+              </div>
+            </div>
+
+            <div class="contact-link-box">
+              <i class="fa-brands fa-linkedin"></i>
+              <div>
+                <span>LinkedIn Profile</span>
+                <a href="https://linkedin.com/in/sai-rohith-royal" target="_blank">Sai Rohith Royal</a>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm">
+            <h3>Send a Message</h3>
+            
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" required placeholder="John Doe">
+            </div>
+
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" required placeholder="john@example.com">
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" required placeholder="Job Opportunity / Project Collaboration">
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" rows="5" required placeholder="Hello Rohith, I reviewed your AI portfolio and would like to discuss..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              <i class="fa-solid fa-paper-plane"></i> Send Message
+            </button>
+            <div id="formStatus" class="form-status"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-container text-center">
+      <p>&copy; 2026 Gadekari Konda Sai Rohith Royal. Designed with passion for AI/ML Engineering.</p>
+      <p class="footer-sub">All terms explained with ELI5 clarity & GitHub repositories linked.</p>
+    </div>
+  </footer>
+
+  <!-- TECH TERM EXPLAINER DRAWER MODAL -->
+  <div class="term-modal-backdrop" id="termModalBackdrop">
+    <div class="term-modal" id="termModal" role="dialog" aria-labelledby="modalTermTitle">
+      <button class="modal-close" id="modalCloseBtn" aria-label="Close term explanation"><i class="fa-solid fa-xmark"></i></button>
+      
+      <div class="modal-header">
+        <span class="modal-category" id="modalTermCategory">AI & Deep Learning</span>
+        <h2 id="modalTermTitle">CNN (Convolutional Neural Network)</h2>
+      </div>
+
+      <div class="modal-body">
+        <div class="explain-card eli5-card">
+          <h3><i class="fa-solid fa-child-reaching"></i> Explain Like I'm 5 (Simple View)</h3>
+          <p id="modalEli5">Explanation goes here...</p>
+        </div>
+
+        <div class="explain-card tech-card">
+          <h3><i class="fa-solid fa-gears"></i> Technical Architecture & How It Works</h3>
+          <p id="modalTechnical">Technical details go here...</p>
+        </div>
+
+        <div class="explain-card implementation-card">
+          <h3><i class="fa-solid fa-laptop-code"></i> How Rohith Applied It In His Projects</h3>
+          <p id="modalImplementation">Implementation context goes here...</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript Script -->
+  <script src="script.js"></script>
+</body>
+</html>
